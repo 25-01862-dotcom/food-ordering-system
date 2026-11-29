@@ -24,6 +24,8 @@ A console-based Point-of-Sale (POS) and inventory management system developed in
 
 ## How to Run
 
-1. **Compile all Java files:**
-   ```bash
-   javac *.java
+### Option 1: Using Terminal / Command Prompt
+* **Step 1: Download or clone the repository**
+  ```bash
+  git clone [https://github.com/25-01862-dotcom/food-ordering-system.git](https://github.com/25-01862-dotcom/food-ordering-system.git)
+  cd food-ordering-system
